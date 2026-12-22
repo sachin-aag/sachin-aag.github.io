@@ -1,0 +1,4 @@
+<figure class="figure">
+  <img src="{{ include.src | relative_url }}" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.caption }}" loading="lazy" decoding="async">
+  {%- if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

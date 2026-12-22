@@ -1,12 +1,14 @@
 ---
-layout: post
 title: "Is Bitcoin Really Decentralised?"
-date: 2021-05-01
+date: 2021-05-01 23:09:43 +0200
+description: "Why proof of work and mining pools make Bitcoin less decentralised than most people think."
 archive: true
-description: Examining the promise of Bitcoin decentralization and the realities of mining pool concentration.
+redirect_from:
+  - /bitcoin/decentralisation/cryptocurrency/2021/05/01/Is-Bitcoin-Really-Decentralised.html
 ---
 
-> I've been working on a new electronic cash system that's fully peer-to-peer, with no trusted third party. — Satoshi Nakamoto
+> I’ve been working on a new electronic cash system that’s fully
+> peer-to-peer, with no trusted third party. — Satoshi Nakamoto
 
 This is the promise of bitcoin: A decentralized cash system, which works without any third party.
 
@@ -16,17 +18,23 @@ As long as honest nodes control the most computing power on the network, the net
 
 ## Proof of Work
 
-Let's take a step back and talk about bitcoin mining. Bitcoin works on a proof of work consensus model. What this means, is that in order to approve a bitcoin transaction, some amount of computational work needs to be performed. Computational work in the case of bitcoin is the computation of a hash function with different inputs. Computational power is measured in terms of hash rate or the number of hashes one can perform per second.
+Let’s take a step back and talk about bitcoin mining. Bitcoin works on a proof of work consensus model. What this means, is that in order to approve a bitcoin transaction, some amount of computational work needs to be performed. Computational work in the case of bitcoin is the computation of a hash function with different inputs. Computational power is measured in terms of hash rate or the number of hashes one can perform per second.
 
 Computational work is done by a network of miners, who get paid for their services, either in the form of a transaction fees or in newly generated bitcoins. The amount of bitcoin that gets generated with each block is fixed and gets halved each year.
 
 Once a miner has performed the work needed to add a block, the other miners start working on the next block based on this block. The longest chain is considered to be the point of truth. In case of two blockchains of the same length, one just has to wait till one of them becomes longer.
 
-For example, consider a sample blockchain where black blocks represent the true version of the blockchain, and purple blocks are blocks for which a miner performed the proof of work and tried to add it to the blockchain. However, this was not included in the main chain as some other blocks were picked by the miners to be included in the chain.
+{% include figure.html src="/assets/decentralised/sidechain.jpeg" width="1081" height="391" caption="A sample blockchain. The purple blocks are stale blocks." %}
+
+For example, in the above diagram, the black blocks represent the true version of the blockchain. The purple blocks are blocks for which a miner performed the proof of work and tried to add it to the blockchain. However, this was not included in the main chain as some other blocks were picked by the miners to be included in the chain.
 
 ## Brief History of Bitcoin Mining
 
-The amount of computing power for bitcoin mining has grown over time. Mining power has increased rather quickly over the years. This is due to rapid improvements in hardware used for bitcoin mining.
+{% include figure.html src="/assets/decentralised/mining.png" width="1904" height="864" caption="Aggregate hash rate of bitcoin miners in Tera hashes/s over time" %}
+
+The amount of computing power for bitcoin mining has grown over time. The plot below has the y axis in the log scale. As can be seen, mining power has increased rather quickly over the years. This is due to rapid improvements in hardware used for bitcoin mining.
+
+{% include figure.html src="/assets/decentralised/mininghw.png" width="916" height="192" caption="A timeline of bitcoin mining hardware" %}
 
 When bitcoin was launched, people started mining bitcoin on their personal computers. Using a CPU, people were able to achieve a hash rate of 2–20 mega hashes per second, i.e. they could perform between 2 million and 20 million hashes in one second.
 
@@ -36,11 +44,13 @@ However, as bitcoin mining started to become a profitable venture, companies sta
 
 These days, most bitcoin mining is done in mining factories, where hundreds or thousands of ASICs are running together. This has made the barrier to entry for bitcoin mining extremely high.
 
-As a sidenote, most ASICs for mining bitcoin are manufactured by a Chinese company called [Bitmain](https://www.bitmain.com/). By some estimates [around 70% of the mining hardware is manufactured by them.](https://spectrum.ieee.org/computing/networks/why-the-biggest-bitcoin-mines-are-in-china)
+As a sidenote, most ASICs for mining bitcoin are manufactured by a chinese company called [Bitmain](https://www.bitmain.com/). By some estimates [around 70% of the mining hardware is manufactured by them.](https://spectrum.ieee.org/computing/networks/why-the-biggest-bitcoin-mines-are-in-china)
 
 ## Mining Pools
 
 It became quite difficult for people to mine bitcoin by themselves as individual users as most people did not have the required hardware. Some people decided to pool their resources and split the computational work and rewards. The first mining pool was started in 2010 called [slushpool](https://slushpool.com/home/).
+
+{% include figure.html src="/assets/decentralised/btcpools.png" width="710" height="389" caption="Bitcoin mining pool share of hash rates" %}
 
 Today there are quite a few mining pools to choose from, although a large number of these are located in China, due to cheap availability of electricity.
 
@@ -64,15 +74,21 @@ There are two ways to exploit a 51% attack. The attacker could choose to double 
 
 Note that the pre-condition is that the attacker controls 51% of the mining power. Hence, he is able to mine blocks faster than anybody else. In order to double spend his cryptocurrency, the attacker could start mining a private fork of the chain and not announce it to the world. He could choose to spend all his cryptocurrency and use it to buy a house or a car.
 
+{% include figure.html src="/assets/decentralised/hacksidechain.png" width="682" height="442" caption="A double spend attack once an attacker controls 51% of mining power" %}
+
 The attacker announces these transactions to the public blockchain. He also maintains a private blockchain where he does not mine these transactions. After a certain amount of time, he announces his private blockchain, and the community accepts this as it has the most amount of work put into it. Hence, the attacker would possess the cryptocurrency as well as the assets he bought.
 
-Note that, at this stage everybody becomes aware of the fraud. This would drive down the price of the cryptocurrency. The community could choose to collectively fix the fraud. Or they could abandon the cryptocurrency altogether. They might also choose to not accept the attacker's blockchain causing a hard fork in the blockchain. This would technically be breaking the protocol.
+Note that, at this stage everybody becomes aware of the fraud. This would drive down the price of the cryptocurrency. The community could choose to collectively fix the fraud. Or they could abandon the cryptocurrency altogether. They might also choose to not accept the attacker’s blockchain causing a hard fork in the blockchain. This would technically be breaking the protocol.
 
 The other thing the attacker could do, is to block certain transactions for a prolonged period of time. This would also drive the price of the cryptocurrency down and reduce trust in the overall system. Eventually, the attacker will lose his majority share of mining power, allowing things to proceed smoothly. That being said, if this happens a few times, people will lose trust in the system.
 
 It is quite difficult to pull off a 51% attack on large cryptocurrencies like bitcoin. The amount of computing power used for bitcoin is a lot, and attaining that much computing power is difficult. Furthermore, the electricity costs to run such a system would also add to the problem. Some sources estimate that this would cost around 15 billion USD. This makes it quite difficult to pull off a 51% attack on bitcoin in a profitable manner.
 
 A malicious government might want to do this in order to take control of the bitcoin network. However, if this happens, it would cause a fork in the bitcoin chain as soon as the users realize what has happened. Nobody would want to stay on the compromised blockchain.
+
+{% include video.html id="ncPyMUfNyVM" title="Andreas Antonopoulos: 51% Bitcoin Attack" %}
+
+This video summarizes this brilliantly. Note that a 51% attack might still be profitable for smaller cryptocurrencies.
 
 While the long term effects of a 51% attack may not be detrimental, it will definitely have some undesirable short term consequences. [These include hard forks in the cryptocurrency, price swings, loss of trust in the algorithm, illegal gains by attackers through double spending, and stolen cryptocurrency](https://www.technologyreview.com/2019/02/19/239592/once-hailed-as-unhackable-blockchains-are-now-getting-hacked/).
 
@@ -91,6 +107,8 @@ One could enforce a rule limiting the number of blocks one miner can add to the 
 ## Some Possible Solutions?
 
 A lot of blockchains are trying to democratize and decentralize. The best example is Ethereum which is resistant to ASICs and can be mined to GPU. This is partially helpful as it allows more people to mine Ethereum. However, the concentration of ethereum mining power into pools is far from democratic.
+
+{% include figure.html src="/assets/decentralised/ethpools.png" width="590" height="380" caption="Ethereum mining pool shares" %}
 
 Miners can switch mining pools easily, so perhaps mining pool power concentration is not such a bad thing. It is still possible for a set of people to buy up GPUs making it harder and less profitable to mine Ethereum.
 
