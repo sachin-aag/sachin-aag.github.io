@@ -1,0 +1,11 @@
+<svg class="icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{%- case include.name -%}
+{%- when "out" -%}<path d="M6 14 14 6M7.500 6H14v6.500"/>
+{%- when "right" -%}<path d="M3.500 10h13M11.500 5l5 5-5 5"/>
+{%- when "left" -%}<path d="M16.500 10h-13M8.500 5l-5 5 5 5"/>
+{%- when "copy" -%}<rect x="7" y="7" width="9.500" height="9.500" rx="1.500"/><path d="M13 7V5a1.500 1.500 0 0 0-1.500-1.500H5A1.500 1.500 0 0 0 3.500 5v6.500A1.500 1.500 0 0 0 5 13h2"/>
+{%- when "check" -%}<path d="m4 10.500 4 4 8-9"/>
+{%- when "sun" -%}<circle cx="10" cy="10" r="3.200"/><path d="M10 2v1.800M10 16.200V18M2 10h1.800M16.200 10H18M4.300 4.300l1.300 1.300M14.400 14.400l1.300 1.300M15.700 4.300l-1.300 1.300M5.600 14.400l-1.300 1.300"/>
+{%- when "moon" -%}<path d="M16.500 12A7 7 0 0 1 8 3.500a7 7 0 1 0 8.500 8.500Z"/>
+{%- endcase -%}
+</svg>

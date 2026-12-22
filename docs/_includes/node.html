@@ -1,0 +1,5 @@
+{%- comment -%} Diagram node. Params: x y w h title sub kind(io|core|store) {%- endcomment -%}
+{%- assign tx = include.x | plus: 14 -%}
+{%- assign mid = include.h | divided_by: 2 | plus: include.y -%}
+{%- assign px = include.x | plus: 4 -%}{%- assign py = include.y | plus: 4 -%}
+<g class="node node-{{ include.kind | default: 'store' }}"><rect class="plate" x="{{ px }}" y="{{ py }}" width="{{ include.w }}" height="{{ include.h }}" rx="4"/><rect class="face" x="{{ include.x }}" y="{{ include.y }}" width="{{ include.w }}" height="{{ include.h }}" rx="4"/><text class="n-title" x="{{ tx }}" y="{{ mid | minus: 4 }}">{{ include.title }}</text><text class="n-sub" x="{{ tx }}" y="{{ mid | plus: 15 }}">{{ include.sub }}</text></g>

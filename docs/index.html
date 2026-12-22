@@ -1,0 +1,304 @@
+---
+layout: default
+---
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .5 7.500 4 0 7.500Z" class="arrowhead"/></marker>
+    <pattern id="dot" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.300" class="dot"/></pattern>
+  </defs>
+</svg>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="status enter"><span class="live" aria-hidden="true"></span><span>Open to Principal / Head of AI</span><span class="status-places">London · Paris · Zurich</span></p>
+      <h1 class="enter">Sachin Agrawal builds AI systems that <em>reach production.</em></h1>
+      <p class="hero-lede enter">Applied AI Architect, Principal ML Engineer and Founder-Builder. I design agentic LLM systems, regulated document-AI and high-scale ML platforms.</p>
+      <p class="hero-creds enter">Ex-Mercedes-Benz R&amp;D. IIT Madras. Founder, CREATORS Community. Currently building regulated document-AI in stealth.</p>
+      <div class="actions enter">
+        {% include copy-email.html %}
+        <a class="btn" href="{{ site.linkedin }}">LinkedIn{% include icon.html name="out" %}</a>
+        <a class="btn" href="{{ site.github }}">GitHub{% include icon.html name="out" %}</a>
+      </div>
+    </div>
+
+    <section class="glance enter" aria-label="At a glance">
+      <div class="cell cell-lead">
+        <p class="cell-label">Vehicle telemetry ingested</p>
+        <p class="cell-figure"><span class="big">20B</span><span class="unit">rows / day</span></p>
+        <p class="cell-note"><span class="visually-hidden">That averages about 231,000 rows every second.</span><span aria-hidden="true">At that rate, <span class="ticker" data-rate="231481">231,481</span> rows <span data-ticker-label>every second</span></span></p>
+      </div>
+      <div class="cell">
+        <p class="cell-label">Regulated doc-AI</p>
+        <p class="cell-figure"><span class="mid">5</span><span class="unit">pilots</span><span class="mid">1</span><span class="unit">paying</span></p>
+        <p class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="on"></i></p>
+      </div>
+      <div class="cell">
+        <p class="cell-label">CREATORS Community</p>
+        <p class="cell-figure"><span class="mid">3,000+</span></p>
+        <p class="cell-note">AI builders, in 6 months</p>
+      </div>
+      <div class="cell">
+        <p class="cell-label">Patents</p>
+        <p class="cell-figure"><span class="mid">2</span></p>
+        <p class="cell-note">1 granted, 1 filed</p>
+      </div>
+      <div class="cell">
+        <p class="cell-label">Publication</p>
+        <p class="cell-figure"><span class="mid">IEEE</span></p>
+        <p class="cell-note">MDM ’24, Brussels</p>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section class="systems" id="systems" data-section aria-labelledby="systems-h">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2 id="systems-h">Selected systems</h2>
+      <p>Four things I founded, led or built, and what came of them.</p>
+    </header>
+
+    <article class="system" data-reveal>
+      <div class="rail">
+        <p class="num">01</p>
+        <dl>
+          <div><dt>Where</dt><dd>Stealth AI Startup, Regulated Pharma &amp; MedTech</dd></div>
+          <div><dt>Role</dt><dd>Co-Founder &amp; CTO</dd></div>
+          <div><dt>When</dt><dd class="mono">Apr 2026 – Present</dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <div class="lead-split">
+          <div>
+            <h3>Regulated document-AI for pharma and MedTech</h3>
+            <p>Enterprise document-AI that automates MDR/IVDR compliance drafting and review. It is agentic, and grounded in retrieval.</p>
+            <ul class="chips"><li>Agentic LLMs</li><li>Retrieval grounding</li><li>MDR / IVDR</li></ul>
+          </div>
+          <div class="callout">
+            <p class="callout-figure"><span>0</span>{% include icon.html name="right" %}<span class="visually-hidden"> to </span><span>5</span></p>
+            <p>enterprise pilots, plus 1 paying customer. Selected for the Campus Founders incubator and founder scholarship.</p>
+          </div>
+        </div>
+        <div class="diagram" role="img" aria-label="Source documents feed a retrieval layer, which grounds an agentic layer that drafts and reviews MDR and IVDR compliance documents.">
+          <svg class="wide" viewBox="-2 0 930 268" aria-hidden="true">
+            <rect class="frame" x="476" y="10" width="212" height="244" rx="6"/><text class="f-label" x="492" y="34">Agentic layer</text>
+            {% include edge.html d="M176 142H234" %}
+            {% include edge.html d="M414 142H444Q456 142 456 130V103Q456 91 468 91H490" %}
+            {% include edge.html d="M414 142H444Q456 142 456 154V187Q456 199 468 199H490" %}
+            {% include edge.html d="M670 91H704Q716 91 716 103V130Q716 142 728 142H744" %}
+            {% include edge.html d="M670 199H704Q716 199 716 187V154Q716 142 728 142H744" %}
+            {% include node.html x=0 y=106 w=174 h=72 title="Source documents" sub="pharma &amp; medtech" kind="io" %}
+            {% include node.html x=238 y=106 w=174 h=72 title="Retrieval" sub="grounding" %}
+            {% include node.html x=494 y=55 w=174 h=72 title="Drafting" sub="llm agents" kind="core" %}
+            {% include node.html x=494 y=163 w=174 h=72 title="Review" sub="llm agents" kind="core" %}
+            {% include node.html x=748 y=106 w=174 h=72 title="Compliance docs" sub="mdr / ivdr" kind="io" %}
+          </svg>
+          <svg class="tall" viewBox="-2 0 328 454" aria-hidden="true">
+            <rect class="frame" x="0" y="202" width="320" height="134" rx="6"/><text class="f-label" x="160" y="226" text-anchor="middle">Agentic layer</text>
+            {% include edge.html d="M160 66V98" %}
+            {% include edge.html d="M160 168V180Q160 190 150 190H90Q80 190 80 200V240" %}
+            {% include edge.html d="M160 168V180Q160 190 170 190H230Q240 190 240 200V240" %}
+            {% include edge.html d="M80 312V342Q80 352 90 352H150Q160 352 160 362V382" %}
+            {% include edge.html d="M240 312V342Q240 352 230 352H170Q160 352 160 362V382" %}
+            {% include node.html x=60 y=2 w=200 h=64 title="Source documents" sub="pharma &amp; medtech" kind="io" %}
+            {% include node.html x=60 y=102 w=200 h=64 title="Retrieval" sub="grounding" %}
+            {% include node.html x=14 y=244 w=138 h=68 title="Drafting" sub="llm agents" kind="core" %}
+            {% include node.html x=168 y=244 w=138 h=68 title="Review" sub="llm agents" kind="core" %}
+            {% include node.html x=60 y=386 w=200 h=62 title="Compliance docs" sub="mdr / ivdr" kind="io" %}
+          </svg>
+        </div>
+      </div>
+    </article>
+
+    <article class="system" data-reveal>
+      <div class="rail">
+        <p class="num">02</p>
+        <dl>
+          <div><dt>Where</dt><dd>Mercedes-Benz R&amp;D</dd></div>
+          <div><dt>Role</dt><dd>Founded the framework</dd></div>
+          <div><dt>When</dt><dd class="mono">2021 – 2025</dd></div>
+        </dl>
+      </div>
+      <div class="body body-side">
+        <div>
+          <h3>Data.Insight.Chat: ask automotive data a question</h3>
+          <p>A multi-agent LLM framework that turns natural language into SQL, refines the query iteratively, and answers with dynamic visualizations across enterprise automotive data.</p>
+          <ul class="chips"><li>AutoGen</li><li>React</li><li>Multi-agent LLMs</li><li>Text-to-SQL</li></ul>
+        </div>
+        <div class="diagram" role="img" aria-label="A natural-language question enters a multi-agent AutoGen framework. Agents generate SQL against automotive data, refine the query in a loop, and visualize the result in a React interface.">
+          <svg class="wide" viewBox="-2 0 566 414" aria-hidden="true">
+            <rect class="frame" x="170" y="6" width="390" height="262" rx="6"/><text class="f-label" x="186" y="30">Agents · AutoGen</text>
+            {% include edge.html d="M142 90H182" %}
+            {% include edge.html d="M334 76H392" %}
+            {% include edge.html d="M396 106H338" %}
+            {% include edge.html d="M470 128V174" %}
+            {% include edge.html d="M260 128V326" %}
+            {% include edge.html d="M470 248V326" %}
+            {% include node.html x=0 y=56 w=140 h=70 title="Question" sub="plain language" kind="io" %}
+            {% include node.html x=186 y=56 w=146 h=70 title="Generate SQL" sub="agent" kind="core" %}
+            {% include node.html x=396 y=56 w=146 h=70 title="Refine query" sub="iterative" kind="core" %}
+            {% include node.html x=396 y=178 w=146 h=70 title="Visualize" sub="agent" kind="core" %}
+            {% include node.html x=186 y=330 w=146 h=70 title="Automotive data" sub="enterprise" %}
+            {% include node.html x=396 y=330 w=146 h=70 title="React interface" sub="dynamic charts" kind="io" %}
+          </svg>
+          <svg class="tall" viewBox="-2 0 328 482" aria-hidden="true">
+            <rect class="frame" x="0" y="92" width="320" height="270" rx="6"/><text class="f-label" x="124" y="116">Agents · AutoGen</text>
+            {% include edge.html d="M76 68V134" %}
+            {% include edge.html d="M142 160H176" %}
+            {% include edge.html d="M180 184H146" %}
+            {% include edge.html d="M242 208V256" %}
+            {% include edge.html d="M76 208V406" %}
+            {% include edge.html d="M242 330V406" %}
+            {% include node.html x=12 y=2 w=140 h=64 title="Question" sub="plain language" kind="io" %}
+            {% include node.html x=12 y=138 w=128 h=68 title="Generate SQL" sub="agent" kind="core" %}
+            {% include node.html x=180 y=138 w=128 h=68 title="Refine query" sub="iterative" kind="core" %}
+            {% include node.html x=180 y=260 w=128 h=68 title="Visualize" sub="agent" kind="core" %}
+            {% include node.html x=0 y=410 w=146 h=64 title="Automotive data" sub="enterprise" %}
+            {% include node.html x=172 y=410 w=146 h=64 title="React interface" sub="dynamic charts" kind="io" %}
+          </svg>
+        </div>
+      </div>
+    </article>
+
+    <article class="system" data-reveal>
+      <div class="rail">
+        <p class="num">03</p>
+        <dl>
+          <div><dt>Where</dt><dd>Mercedes-Benz R&amp;D</dd></div>
+          <div><dt>Role</dt><dd>Technical / development lead</dd></div>
+          <div><dt>Team</dt><dd>~15 engineers, global</dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <h3 class="h3-wide">A feature store for 20 billion rows of vehicle telemetry a day</h3>
+        <div class="diagram" role="img" aria-label="Vehicle telemetry streams through Confluent Kafka into Databricks, which fills a feature store with real-time and batch features. The stack runs on Azure.">
+          <svg class="wide" viewBox="-2 0 930 262" aria-hidden="true">
+            <rect class="frame" x="714" y="6" width="210" height="204" rx="6"/><text class="f-label" x="730" y="30">Feature store</text>
+            {% include edge.html d="M176 122H234" %}
+            {% include edge.html d="M414 122H472" %}
+            {% include edge.html d="M652 122H676Q688 122 688 110V92Q688 80 700 80H726" %}
+            {% include edge.html d="M652 122H676Q688 122 688 134V150Q688 162 700 162H726" %}
+            {% include node.html x=0 y=86 w=174 h=72 title="Vehicle telemetry" sub="20B rows / day" kind="io" %}
+            {% include node.html x=238 y=86 w=174 h=72 title="Confluent Kafka" sub="streaming" %}
+            {% include node.html x=476 y=86 w=174 h=72 title="Databricks" sub="processing" %}
+            {% include node.html x=730 y=46 w=174 h=66 title="Real-time" sub="features" kind="core" %}
+            {% include node.html x=730 y=128 w=174 h=66 title="Batch" sub="features" kind="core" %}
+            <path class="ground" d="M238 236H924M238 230V242M924 230V242"/><rect class="ground-gap" x="548" y="224" width="66" height="24"/><text class="f-label" x="581" y="241" text-anchor="middle">Azure</text>
+          </svg>
+          <svg class="tall" viewBox="-2 0 328 438" aria-hidden="true">
+            <rect class="frame" x="0" y="302" width="320" height="130" rx="6"/><text class="f-label" x="160" y="326" text-anchor="middle">Feature store</text>
+            {% include edge.html d="M160 66V98" %}
+            {% include edge.html d="M160 166V198" %}
+            {% include edge.html d="M160 266V278Q160 288 150 288H90Q80 288 80 298V338" %}
+            {% include edge.html d="M160 266V278Q160 288 170 288H230Q240 288 240 298V338" %}
+            {% include node.html x=60 y=2 w=200 h=64 title="Vehicle telemetry" sub="20B rows / day" kind="io" %}
+            {% include node.html x=60 y=102 w=200 h=64 title="Confluent Kafka" sub="streaming" %}
+            {% include node.html x=60 y=202 w=200 h=64 title="Databricks" sub="on azure" %}
+            {% include node.html x=14 y=342 w=138 h=68 title="Real-time" sub="features" kind="core" %}
+            {% include node.html x=168 y=342 w=138 h=68 title="Batch" sub="features" kind="core" %}
+          </svg>
+        </div>
+        <ul class="outcomes">
+          <li><span class="figure-num">200+</span>data-driven product decisions in 6 months, from an end-to-end data governance and analytics pipeline</li>
+          <li><span class="figure-num">+10%</span>digital extras sales, from a two-tower recommender</li>
+          <li><span class="figure-num">+40%</span>forecast accuracy, from an earlier gradient boosting model for lease residual values</li>
+        </ul>
+        <ul class="chips"><li>Confluent Kafka</li><li>Databricks</li><li>Azure</li><li>Two-tower recommender</li><li>Gradient boosting</li></ul>
+      </div>
+    </article>
+
+    <article class="system" data-reveal>
+      <div class="rail">
+        <p class="num">04</p>
+        <dl>
+          <div><dt>Role</dt><dd>Founder, CREATORS Community</dd></div>
+          <div><dt>When</dt><dd class="mono">Jul 2025 – Present</dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <figure class="crowd">
+          <svg class="wide" viewBox="0 0 1000 300" role="img" aria-label="A field of 3,000 dots, one for each builder in the community."><rect width="1000" height="300" fill="url(#dot)"/></svg>
+          <svg class="tall" viewBox="0 0 500 600" role="img" aria-label="A field of 3,000 dots, one for each builder in the community."><rect width="500" height="600" fill="url(#dot)"/></svg>
+          <figcaption>3,000 dots, one per builder. The community reached this size in 6 months.</figcaption>
+        </figure>
+        <div class="lead-split lead-even">
+          <div>
+            <h3>CREATORS, a community of AI developers and founders</h3>
+            <p>Hackathons and technical events with Cursor, RunPod and ElevenLabs, plus enterprise AI workshops and speaking. Cursor Ambassador for Baden-Württemberg.</p>
+          </div>
+          <div>
+            <h4>Hands-on LLM R&amp;D</h4>
+            <p>Alongside the community, I run my own experiments: training an LLM end to end, and fine-tuning with LoRA.</p>
+            <ul class="chips"><li>LLM training</li><li>LoRA fine-tuning</li></ul>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="record" id="record" data-section aria-labelledby="record-h">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2 id="record-h">Track record</h2>
+      <p>Patents, publications, education and speaking.</p>
+    </header>
+    <div class="index">
+      <section class="index-col" data-reveal aria-labelledby="r-pat">
+        <h3 id="r-pat">Patents and publication</h3>
+        <ul>
+          <li>
+            <p class="entry-meta"><span class="badge">IN 201641037373</span><span class="granted">Granted</span><span>Issued May 4, 2018</span></p>
+            <p class="entry-title">System and Method for Optimal Positioning of Base Station Antenna</p>
+            <p class="entry-note">Indian patent. Neural-network optimization.</p>
+          </li>
+          <li>
+            <p class="entry-meta"><span class="badge">DE102023004039A1</span><span>Filed</span></p>
+            <p class="entry-title">Real-time driver distraction and cognitive-load prediction</p>
+            <p class="entry-note">German patent filing. Uses in-car sensors.</p>
+          </li>
+          <li>
+            <p class="entry-meta"><span class="badge">IEEE MDM 2024</span><span>Brussels</span></p>
+            <p class="entry-title">HySAAD – A Hybrid Selection Approach for Anonymization by Design in the Automotive Domain</p>
+          </li>
+        </ul>
+      </section>
+      <section class="index-col" data-reveal aria-labelledby="r-edu">
+        <h3 id="r-edu">Education and speaking</h3>
+        <ul>
+          <li>
+            <p class="entry-meta"><span class="badge">M.Tech</span><span>9.0/10</span></p>
+            <p class="entry-title">Electrical Engineering, IIT Madras</p>
+            <p class="entry-note">RBCDSAI thesis under Dr. Balaraman Ravindran on deep learning for chemical reaction prediction and drug design.</p>
+          </li>
+          <li>
+            <p class="entry-meta"><span class="badge">B.Tech</span><span>8.87/10</span></p>
+            <p class="entry-title">Electrical Engineering, IIT Madras</p>
+            <p class="entry-note">Minor in Operations Research.</p>
+          </li>
+          <li>
+            <p class="entry-meta"><span class="badge">Speaker</span><span>2023</span></p>
+            <p class="entry-title">Drive AI Summit</p>
+          </li>
+          <li>
+            <p class="entry-meta"><span class="badge">Guest</span></p>
+            <p class="entry-title">BIorDie Podcast</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="writing" id="writing" data-section aria-labelledby="writing-h">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2 id="writing-h">Writing</h2>
+      <p>Earlier pieces from 2021. <a href="{{ '/writing/' | relative_url }}">Open the archive</a></p>
+    </header>
+    <div data-reveal>
+      {% include post-list.html posts=site.posts %}
+    </div>
+  </div>
+</section>

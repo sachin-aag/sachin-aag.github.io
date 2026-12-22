@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  {%- if page.url == "/" -%}
+    {%- assign meta_title = site.title | append: " · Applied AI Architect & Founder-Builder" -%}
+  {%- else -%}
+    {%- assign meta_title = page.title | append: " · " | append: site.title -%}
+  {%- endif -%}
+  {%- assign meta_desc = page.description | default: site.description | strip_newlines | escape -%}
+  {%- assign v = site.time | date: "%s" %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ meta_title | escape }}</title>
+  <meta name="description" content="{{ meta_desc }}">
+  <meta name="author" content="{{ site.author }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ meta_title | escape }}">
+  <meta property="og:description" content="{{ meta_desc }}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:image" content="{{ '/assets/og.png' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sachin Agrawal builds AI systems that reach production.">
+  {%- if page.layout == 'post' %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {%- endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F6F5F0">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/instrument-serif.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/plus-jakarta-sans.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function (root) {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      root.dataset.theme = dark ? 'dark' : 'light';
+      root.classList.add('js');
+    })(document.documentElement);
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ v }}">
+  <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ v }}" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap site-header-in">
+      <a class="wordmark" href="{{ '/' | relative_url }}">Sachin Agrawal</a>
+      <nav aria-label="Main">
+        <a href="{{ '/' | relative_url }}#systems" data-nav="systems">Systems</a>
+        <a href="{{ '/' | relative_url }}#record" data-nav="record">Record</a>
+        <a href="{% if page.url == '/' %}#writing{% else %}{{ '/writing/' | relative_url }}{% endif %}" data-nav="writing"{% if page.url contains '/writing/' %} aria-current="true"{% endif %}>Writing</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+        <span class="to-dark">{% include icon.html name="moon" %}</span>
+        <span class="to-light">{% include icon.html name="sun" %}</span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+{{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-line">Hiring for applied AI in <em>London, Paris or Zurich?</em></p>
+      <div class="footer-row">
+        <a class="footer-mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <p class="footer-links"><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ site.github }}">GitHub</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+      </div>
+      <p class="footer-legal">© {{ site.time | date: "%Y" }} Sachin Agrawal</p>
+    </div>
+  </footer>
+  <p class="visually-hidden" role="status" id="status"></p>
+</body>
+</html>
