@@ -1,0 +1,31 @@
+<div class="demo demo-cite" data-demo data-steps="5" data-step="4">
+  <div class="cite-top">
+    <p class="demo-say" data-say>
+      <span data-from="0" data-to="0">Four confident sentences. Which would you sign?</span>
+      <span data-from="1" data-to="1">Claim one checks out. It’s in the intended purpose.</span>
+      <span data-from="2" data-to="2">Claim two checks out. The hours match the bench report.</span>
+      <span data-from="3" data-to="3">Claim three checks out. The risk file backs it up.</span>
+      <span data-from="4" data-to="4">Claim four? Nobody ever wrote that down. It doesn’t ship.</span>
+    </p>
+    <button class="switch" type="button" role="switch" aria-checked="true" data-switch><span>Citations</span><i aria-hidden="true"></i></button>
+  </div>
+  <div class="cite-grid">
+    <div class="draft">
+      <p class="pane-label">Draft</p>
+      <p class="claim" data-claim="1">The device is a wristband that measures hand tremor in adults. <span class="ref" data-from="1">1</span></p>
+      <p class="claim" data-claim="2">It stayed within tolerance for 1,200 hours of bench testing. <span class="ref" data-from="2">2</span></p>
+      <p class="claim" data-claim="3">Residual risks are acceptable under the risk management plan. <span class="ref" data-from="3">3</span></p>
+      <p class="claim claim-bad" data-claim="4"><span class="claim-text">Patients absolutely love it.</span> <span class="ref ref-bad" data-from="4">no source</span></p>
+    </div>
+    <div class="sources">
+      <p class="pane-label">Sources</p>
+      <p class="source" data-source="1"><b>Intended purpose, p. 2</b>“…intended to <mark>measure hand tremor in adults</mark> aged 18 and over.”</p>
+      <p class="source" data-source="2"><b>Bench test report, p. 14</b>“All units remained <mark>within tolerance for 1,200 h</mark>.”</p>
+      <p class="source" data-source="3"><b>Risk management file, p. 31</b>“Overall <mark>residual risk is judged acceptable</mark>.”</p>
+      <p class="source source-none" data-source="4">Looked everywhere. Nothing.</p>
+    </div>
+    <svg class="cite-line" aria-hidden="true"><path/></svg>
+  </div>
+  {% include demo-bar.html steps="Draft|Claim 1|Claim 2|Claim 3|Claim 4" label="Citation check steps" %}
+  <p class="demo-note">Imaginary device, imaginary paperwork, scripted check. The habit is real.</p>
+</div>

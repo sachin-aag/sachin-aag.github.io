@@ -1,9 +1,9 @@
 # GitHub Pages builds this folder: branch `previous`, path `/docs`.
 title: Sachin Agrawal
 description: >-
-  Applied AI Architect, Principal ML Engineer & Founder-Builder designing
-  production agentic LLM systems, regulated document-AI and high-scale ML
-  platforms.
+  I'm Sachin Agrawal, an applied AI architect and founder. I build agents that
+  fix their own SQL, document-AI that cites its sources, and the data platforms
+  underneath.
 url: "https://sachin-aag.github.io"
 baseurl: ""
 lang: en

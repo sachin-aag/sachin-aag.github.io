@@ -1,0 +1,51 @@
+{%- comment -%}
+  Data.Insight.Chat, canned. data-from / data-to give the steps an element is shown for.
+{%- endcomment -%}
+<div class="demo demo-loop" data-demo data-steps="5" data-step="4">
+  <div class="agents" aria-hidden="true">
+    <span class="agent" data-on="0">You</span>
+    <span class="agent" data-on="1 3">Writer</span>
+    <span class="agent" data-on="2">Critic</span>
+    <span class="agent" data-on="4">Charts</span>
+    <i class="agent-token"></i>
+  </div>
+  <div class="loop-grid">
+    <ul class="talk">
+      <li class="say-you" data-from="0"><b>You</b>Which body type loses the most range in winter?</li>
+      <li data-from="1"><b>Writer</b>Easy. First draft is up.</li>
+      <li class="say-critic" data-from="2"><b>Critic</b>That’s range <em>in</em> winter. They asked for range <em>lost</em>.</li>
+      <li data-from="3"><b>Writer</b>Annoying, but fair. Comparing with summer.</li>
+      <li data-from="4"><b>Charts</b>Vans, at 31%. Wrap up warm.</li>
+    </ul>
+    <div class="bench">
+      <div class="sql">
+        <p class="pane-label">query.sql</p>
+        <pre class="sql-empty" data-from="0" data-to="0"><span class="caret"></span></pre>
+        <pre class="sql-draft" data-from="1" data-to="2"><i>SELECT</i> body_type,
+  <i>AVG</i>(km)
+<i>FROM</i> trips
+<mark><i>WHERE</i> season = 'winter'</mark>
+<i>GROUP BY</i> body_type</pre>
+        <pre data-from="3"><i>SELECT</i> body_type, 1 -
+    <i>AVG</i>(km) <i>FILTER</i> <span class="br">
+      </span>(<i>WHERE</i> season = 'winter')
+  / <i>AVG</i>(km) <i>FILTER</i> <span class="br">
+      </span>(<i>WHERE</i> season = 'summer')
+  <i>AS</i> lost
+<i>FROM</i> trips <i>GROUP BY</i> body_type
+<i>ORDER BY</i> lost <i>DESC</i></pre>
+      </div>
+      <div class="chart" data-charted>
+        <p class="pane-label">Winter range lost</p>
+        <ul>
+          <li style="--v:.31"><span>Van</span><i></i><b>31%</b></li>
+          <li style="--v:.27"><span>SUV</span><i></i><b>27%</b></li>
+          <li style="--v:.22"><span>Estate</span><i></i><b>22%</b></li>
+          <li style="--v:.19"><span>Hatchback</span><i></i><b>19%</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  {% include demo-bar.html steps="Ask|Draft|Argue|Fix|Chart" label="Agent loop steps" %}
+  <p class="demo-note">A scripted replay with made-up numbers. The real data stayed at work.</p>
+</div>

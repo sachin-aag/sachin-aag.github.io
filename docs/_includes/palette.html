@@ -1,0 +1,78 @@
+{%- assign home = '/' | relative_url -%}
+<dialog class="palette" id="palette" aria-label="Playground and commands">
+  <div class="palette-in" data-view="list">
+    <div class="view-list">
+      <div class="palette-top">
+        {% include icon.html name="cmd" %}
+        <input id="palette-q" type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-label="Search commands" placeholder="What do you want to poke?" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+        <button class="palette-x" type="button" data-close>Close</button>
+      </div>
+      <div class="palette-mid">
+        <div class="palette-scroll" id="palette-list" role="listbox" aria-label="Commands">
+          <i class="palette-glow" aria-hidden="true"></i>
+          <div role="group" aria-labelledby="pg-play">
+            <p id="pg-play" class="palette-group">Playground</p>
+            <div role="option" id="po-loop" data-scene="loop" data-words="sql autogen chart data insight chat text2sql mercedes demo ai">{% include icon.html name="loop" %}<span>Step through the Data.Insight.Chat agent loop</span><small>Two agents, one argument</small></div>
+            <div role="option" id="po-cite" data-scene="cite" data-words="citation grounding rag regulated pharma medtech mdr ivdr compliance document demo ai">{% include icon.html name="quote" %}<span>Trace a regulated doc-AI citation check</span><small>Spot the fib</small></div>
+            <div role="option" id="po-tldr" data-scene="tldr" data-words="recruiter summary cv resume about who hire hiring short">{% include icon.html name="timer" %}<span>Recruiter 15-second TL;DR</span><small>I’ll time myself</small></div>
+            <div role="option" id="po-city" data-scene="city" data-words="location move relocate where office cities">{% include icon.html name="pin" %}<span>Why London, Paris or Zurich?</span><small>Boarding soon</small></div>
+            <div role="option" id="po-wave" data-run="wave" data-href="{{ home }}#sys-4" data-words="creators community dots field party">{% include icon.html name="dots" %}<span>Wake up 3,000 builders</span><small>Loud</small></div>
+          </div>
+          <div role="group" aria-labelledby="pg-go">
+            <p id="pg-go" class="palette-group">Go to</p>
+            <div role="option" id="po-sys" data-href="{{ home }}#systems" data-words="projects work built">{% include icon.html name="layers" %}<span>Systems</span></div>
+            <div role="option" id="po-rec" data-href="{{ home }}#record" data-words="patents ieee education iit madras paper speaking podcast">{% include icon.html name="medal" %}<span>Track record</span></div>
+            <div role="option" id="po-wri" data-href="{{ '/writing/' | relative_url }}" data-words="blog posts essays bitcoin blockchain archive">{% include icon.html name="pen" %}<span>Writing</span></div>
+            <div role="option" id="po-li" data-href="{{ site.linkedin }}" data-words="social profile">{% include icon.html name="out" %}<span>LinkedIn</span></div>
+            <div role="option" id="po-gh" data-href="{{ site.github }}" data-words="code repos">{% include icon.html name="out" %}<span>GitHub</span></div>
+          </div>
+          <div role="group" aria-labelledby="pg-do">
+            <p id="pg-do" class="palette-group">Do</p>
+            <div role="option" id="po-copy" data-run="copy" data-words="contact mail address hire">{% include icon.html name="copy" %}<span>Copy my email</span><small>{{ site.email }}</small></div>
+            <div role="option" id="po-theme" data-run="theme" data-words="dark light mode night colour color">{% include icon.html name="moon" %}<span>Flip the lights</span><small data-theme-hint></small></div>
+            <div role="option" id="po-sudo" data-secret="sudo hire please" data-href="mailto:{{ site.email }}?subject=sudo%20hire%20sachin" hidden>{% include icon.html name="key" %}<span>sudo hire sachin</span><small>Permission granted</small></div>
+          </div>
+        </div>
+        <p class="palette-none" hidden>Nothing for that. I’m a small script, not a large language model. Try “SQL”, “citation” or “hire”.</p>
+      </div>
+      <p class="palette-foot" aria-hidden="true"><span><kbd>{% include icon.html name="updown" %}</kbd>move</span><span><kbd>{% include icon.html name="enter" %}</kbd>open</span><span><kbd>esc</kbd>close</span><span class="foot-joke">No API keys. Just JavaScript.</span></p>
+    </div>
+    <div class="view-scene">
+      <div class="palette-top">
+        <button class="palette-back" type="button" data-back aria-label="Back to commands">{% include icon.html name="left" %}</button>
+        <h2 tabindex="-1" data-scene-title></h2>
+        <button class="palette-x" type="button" data-close>Close</button>
+      </div>
+      <div class="palette-scroll" data-scene-body></div>
+      <p class="palette-foot" aria-hidden="true"><span class="foot-steps"><kbd>{% include icon.html name="left" %}</kbd><kbd>{% include icon.html name="right" %}</kbd>step</span><span><kbd>esc</kbd>back</span></p>
+    </div>
+  </div>
+</dialog>
+
+<template id="scene-loop" data-title="The Data.Insight.Chat agent loop">{% include demo-loop.html %}</template>
+<template id="scene-cite" data-title="A regulated doc-AI citation check">{% include demo-cite.html %}</template>
+<template id="scene-tldr" data-title="Me, in 15 seconds">
+  <div class="tldr">
+    <p class="tldr-clock" aria-hidden="true"><b data-left>15</b><i><s></s></i></p>
+    <ol>
+      <li><b>Who</b><span>I’m Sachin. I’m an applied AI architect and founder who still writes the code.</span></li>
+      <li><b>Now</b><span>Co-founder and CTO of a stealth startup in regulated pharma and MedTech. 5 enterprise pilots, 1 paying customer.</span></li>
+      <li><b>Before</b><span>Mercedes-Benz R&amp;D. I led ~15 engineers on a 20B-rows-a-day feature store and founded Data.Insight.Chat.</span></li>
+      <li><b>Also</b><span>Founder, CREATORS Community (3,000+ builders). One patent granted, one filed. An IEEE paper. IIT Madras.</span></li>
+      <li><b>Next</b><span>Principal or Head of AI, in London, Paris or Zurich.</span></li>
+    </ol>
+    <p class="tldr-end"><button class="btn btn-solid" type="button" data-scene-copy>{% include icon.html name="copy" %}Copy my email</button><a class="btn" href="{{ site.linkedin }}">LinkedIn{% include icon.html name="out" %}</a></p>
+  </div>
+</template>
+<template id="scene-city" data-title="London, Paris or Zurich?">
+  <div class="board">
+    <p class="board-head" aria-hidden="true"><span>To</span><span>Local time</span><span>Remarks</span></p>
+    <ul>
+      <li><b>London</b><time data-tz="Europe/London">--:--</time><span>Google DeepMind’s home town. The only one where I’d have to change my watch.</span></li>
+      <li><b>Paris</b><time data-tz="Europe/Paris">--:--</time><span>Mistral’s home town. Zero jet lag, dangerous bakeries.</span></li>
+      <li><b>Zurich</b><time data-tz="Europe/Zurich">--:--</time><span>ETH’s home town. Trains with better uptime than most APIs.</span></li>
+    </ul>
+    <p class="board-end">Joking aside: I’m open to Principal and Head of AI roles in all three. Pick a gate.</p>
+    <p class="tldr-end"><button class="btn btn-solid" type="button" data-scene-copy>{% include icon.html name="copy" %}Copy my email</button></p>
+  </div>
+</template>
