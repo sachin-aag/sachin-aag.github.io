@@ -3,6 +3,7 @@ title: "Meeting Your Friends"
 date: 2021-05-01 23:06:43 +0200
 description: "Short fiction. Four friends on a yacht take a drug that lets them feel what the others feel."
 archive: true
+homepage: false
 redirect_from:
   - /bitcoin/decentralisation/cryptocurrency/blockchain/2021/05/01/Meeting-your-friends.html
 ---

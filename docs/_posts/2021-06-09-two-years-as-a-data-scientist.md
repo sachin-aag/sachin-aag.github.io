@@ -3,6 +3,7 @@ title: "Two Years as a Data Scientist"
 date: 2021-06-09 23:10:43 +0200
 description: "Lessons on trust, documentation, managers, memes and very large meetings."
 archive: true
+homepage: false
 redirect_from:
   - /data/science/corporate/humor/2021/06/09/Two-years-as-a-data-scientist.html
 ---
