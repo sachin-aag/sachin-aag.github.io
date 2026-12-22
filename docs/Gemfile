@@ -1,0 +1,5 @@
+source "https://rubygems.org"
+
+# Pins the same Jekyll and plugin versions GitHub Pages runs in production.
+gem "github-pages", group: :jekyll_plugins
+gem "webrick"

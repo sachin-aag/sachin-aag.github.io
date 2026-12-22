@@ -1,0 +1,35 @@
+# GitHub Pages builds this folder: branch `previous`, path `/docs`.
+title: Sachin Agrawal
+description: >-
+  Applied AI Architect, Principal ML Engineer & Founder-Builder designing
+  production agentic LLM systems, regulated document-AI and high-scale ML
+  platforms.
+url: "https://sachin-aag.github.io"
+baseurl: ""
+lang: en
+
+author: Sachin Agrawal
+email: sachinagrawal272@gmail.com
+linkedin: https://www.linkedin.com/in/sachinai/
+github: https://github.com/sachin-aag
+
+timezone: Europe/Berlin
+permalink: /writing/:title/
+
+# All three ship with GitHub Pages; no custom Ruby.
+plugins:
+  - jekyll-feed
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
