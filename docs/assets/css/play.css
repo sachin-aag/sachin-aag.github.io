@@ -227,8 +227,8 @@ html:not(.js) .demo-say span:not(:last-child) { display: none; }
 @keyframes unpop { to { opacity: 0; transform: translateY(-6px) scale(.97); } }
 @keyframes fade { from { opacity: 0; } }
 .palette-in { display: grid; height: 100%; }
-.view-list, .view-scene { grid-area: 1 / 1; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; min-width: 0; min-height: 0; transition: transform .45s var(--ease), opacity .25s, visibility .25s; }
-[data-view="list"] .view-list, [data-view="scene"] .view-scene { transition: transform .45s var(--ease), opacity .25s; }
+.view-list, .view-scene { grid-area: 1 / 1; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; min-width: 0; min-height: 0; transition: transform .45s var(--ease), opacity .1s, visibility .1s; }
+[data-view="list"] .view-list, [data-view="scene"] .view-scene { transition: transform .45s var(--ease), opacity .22s .09s; }
 [data-view="list"] .view-scene { opacity: 0; visibility: hidden; transform: translateX(40px); }
 [data-view="scene"] .view-list { opacity: 0; visibility: hidden; transform: translateX(-40px); }
 .palette-top { display: flex; align-items: center; gap: 12px; height: 64px; padding: 0 14px 0 20px; border-bottom: 1px solid var(--rule); }
