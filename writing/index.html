@@ -1,0 +1,40 @@
+---
+layout: default
+title: Writing
+description: Notes on AI systems, technology, and building — including archived posts from 2021.
+---
+<header class="site-header">
+  <div class="container">
+    <nav class="site-nav">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/writing/' | relative_url }}">Writing</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <section class="hero" style="margin-bottom: var(--space-8);">
+      <h1 class="hero-name" style="font-size: var(--text-3xl);">Writing</h1>
+      <p class="writing-page-intro">
+        Notes on AI systems, technology, and building. The archived posts below were written in 2021 during my early years as a data scientist at Mercedes-Benz.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Earlier Notes (2021 Archive)</h2>
+      
+      <ul class="writing-list">
+        {% assign archive_posts = site.posts | where: "archive", true | sort: 'date' | reverse %}
+        {% for post in archive_posts %}
+        <li class="writing-item">
+          <a href="{{ post.url | relative_url }}">
+            <h3 class="writing-title">{{ post.title }}</h3>
+            <p class="writing-meta">{{ post.date | date: "%B %d, %Y" }} · <span class="archive-label">Archive</span></p>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+  </div>
+</main>
