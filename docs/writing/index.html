@@ -1,0 +1,25 @@
+---
+layout: default
+title: Writing
+description: "Things I wrote down, including the full 2021 archive."
+---
+{%- assign current = site.posts | where_exp: "p", "p.archive != true" -%}
+{%- assign archive = site.posts | where_exp: "p", "p.archive == true" -%}
+<div class="wrap page">
+  <header class="page-head">
+    <h1>Things I wrote down</h1>
+  </header>
+  {%- if current.size > 0 %}
+  <section class="page-section" aria-labelledby="notes">
+    <h2 id="notes">Notes</h2>
+    {% include post-list.html posts=current %}
+  </section>
+  {%- endif %}
+  <section class="page-section" aria-labelledby="archive">
+    <div>
+      <h2 id="archive">2021 archive</h2>
+      <p>Kept exactly as opinionated as I wrote them. The figures and predictions are from 2021 too.</p>
+    </div>
+    {% include post-list.html posts=archive %}
+  </section>
+</div>

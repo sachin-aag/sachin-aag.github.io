@@ -1,0 +1,51 @@
+{%- comment -%} Draggable, flippable cards. Positions and sizes live in play.css; behaviour in home.js. {%- endcomment -%}
+<div class="desk" data-desk>
+  <button class="stamp stamp-ai" type="button" aria-pressed="false" aria-label="AI Systems stamp. Flip it over." data-back="I build four kinds. Scroll down and press their buttons.">
+    <span class="tilt"><span class="flip">
+      <span class="face front">
+        <svg viewBox="0 0 120 104" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M60 18a34 34 0 0 1 34 34M94 52a34 34 0 0 1-34 34M60 86a34 34 0 0 1-34-34M26 52a34 34 0 0 1 34-34" stroke-dasharray="1 5" stroke-linecap="round"/><path d="M60 29v46M37 52h46"/></g><g fill="currentColor"><circle cx="60" cy="18" r="9"/><circle cx="94" cy="52" r="9"/><circle cx="60" cy="86" r="9"/><circle cx="26" cy="52" r="9"/></g><rect x="49" y="41" width="22" height="22" rx="4" fill="currentColor"/></svg>
+        <span class="stamp-name">AI Systems</span>
+        <span class="stamp-small"><span>first class</span><span>×4</span></span>
+      </span>
+      <span class="face back"><span>I build four kinds. Scroll down and press their buttons.</span></span>
+    </span></span>
+  </button>
+
+  <button class="stamp stamp-crew" type="button" aria-pressed="false" aria-label="CREATORS 3k+ sticker. Flip it over." data-back="3,000+ AI builders in six months. My notifications never recovered.">
+    <span class="tilt"><span class="flip">
+      <span class="face front">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="ring" d="M100 100m-76 0a76 76 0 1 1 152 0a76 76 0 1 1-152 0"/></defs><text><textPath href="#ring" textLength="470">CREATORS COMMUNITY • AI BUILDERS • </textPath></text></svg>
+        <span class="crew-num">3k+</span><span class="crew-sub">builders</span>
+      </span>
+      <span class="face back"><span>3,000+ AI builders in six months. My notifications never recovered.</span></span>
+    </span></span>
+  </button>
+
+  <button class="stamp stamp-pat" type="button" aria-pressed="false" aria-label="5 Patents card. Flip it over." data-back="Car data, licences, recommendations, drivers, antennas. Plus an IEEE paper on data privacy.">
+    <span class="tilt"><span class="flip">
+      <span class="face front">
+        <span class="pat-num">5</span>
+        <span class="pat-text"><span class="stamp-name">Patents</span><span class="stamp-small">1 granted, 4 filed</span></span>
+        <svg viewBox="0 0 90 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M45 38 27 94M45 38l18 56M38.500 58h13M34 72h22M29.500 86h31M34 72l22 14M56 72 34 86M38.500 58 56 72M51.500 58 34 72"/><path d="M34 41a15 15 0 0 1 0-22M56 19a15 15 0 0 1 0 22M25 50a28 28 0 0 1 0-40M65 10a28 28 0 0 1 0 40"/><circle cx="45" cy="30" r="4"/></g></svg>
+      </span>
+      <span class="face back"><span>Car data, licences, recommendations, drivers, antennas. Plus an IEEE paper on data privacy.</span></span>
+    </span></span>
+  </button>
+
+  <button class="stamp stamp-tag" type="button" aria-pressed="false" aria-label="London · Paris · Zurich luggage tag. Flip it over." data-back="Tick a box. I’ll start packing.">
+    <span class="tilt"><span class="flip">
+      <span class="face front">
+        <span class="tag-hole"></span>
+        <span class="stamp-small">deliver to</span>
+        <span class="tag-city"><i></i>London</span><span class="tag-city"><i></i>Paris</span><span class="tag-city"><i></i>Zurich</span>
+        <span class="tag-bars"></span>
+      </span>
+      <span class="face back"><span>Tick a box. I’ll start packing.</span></span>
+    </span></span>
+  </button>
+
+  <button class="keycaps" type="button" data-open-palette aria-haspopup="dialog" aria-label="Open the playground">
+    <span class="cap" data-cap="mod"><span data-mod>{% include icon.html name="cmd" %}</span></span><span class="cap cap-k" data-cap="k"><span>K</span></span>
+  </button>
+  <p class="desk-hint"><span>Drag them. Throw them. Click to flip.</span><button type="button" data-tidy hidden>Tidy my desk</button></p>
+</div>

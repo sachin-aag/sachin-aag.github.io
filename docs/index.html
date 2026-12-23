@@ -1,0 +1,248 @@
+---
+layout: default
+---
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .5 7.500 4 0 7.500Z" class="arrowhead"/></marker>
+    <pattern id="dot" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.300" class="dot"/></pattern>
+  </defs>
+</svg>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="status enter"><span class="live" aria-hidden="true"></span><span>I’m open to Principal / Head of AI roles</span></p>
+      <h1 class="enter">I’m Sachin. I build AI that <em>shows its work.</em></h1>
+      <p class="hero-lede enter">So here’s mine. I’ve built document-AI that cites its sources{% include cite.html n=1 label="the regulated document-AI" %}, agents that fix their own SQL{% include cite.html n=2 label="Data.Insight.Chat" %} and the data plumbing nobody puts on a poster{% include cite.html n=3 label="the feature store" %}. I also founded CREATORS, where 3,000+ AI builders hang out{% include cite.html n=4 label="CREATORS" %}.</p>
+      <button class="bigpill enter" type="button" data-open-palette aria-haspopup="dialog">
+        <span class="bigpill-text"><b>Open the playground</b><span>Run an agent. Catch a fib. Hire me in 15 seconds.</span></span>
+        {% include keys.html %}
+      </button>
+      <p class="hero-links enter"><button type="button" data-copy>{% include icon.html name="copy" %}Copy my email</button><a href="{{ site.linkedin }}">LinkedIn{% include icon.html name="out" %}</a><a href="{{ site.github }}">GitHub{% include icon.html name="out" %}</a></p>
+    </div>
+    {% include desk.html %}
+  </div>
+</section>
+
+<section class="systems" id="systems" data-section aria-labelledby="systems-h">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2 id="systems-h">Here’s what I actually built</h2>
+      <p>Four systems, all with buttons. Please press the buttons.</p>
+    </header>
+
+    <article class="system" id="sys-1" data-reveal>
+      <div class="rail">
+        <p class="num">[1]</p>
+        <dl>
+          <div><dt>Where</dt><dd>Stealth AI Startup, Regulated Pharma &amp; MedTech</dd></div>
+          <div><dt>I’m the</dt><dd>Co-Founder &amp; CTO</dd></div>
+          <div><dt>Since</dt><dd class="mono">Apr 2026</dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <div class="lead-split">
+          <div>
+            <h3>AI for paperwork where “probably” isn’t good enough</h3>
+            <p>My startup automates MDR and IVDR compliance drafting and review for pharma and MedTech. The agents are grounded in retrieval, so every sentence should be able to answer one question: says who?</p>
+          </div>
+          <div class="callout">
+            <p class="callout-figure"><span>5</span><small>pilots</small><span>1</span><small>paying</small></p>
+            <p>Five enterprise pilots and one paying customer so far. We’re in the Campus Founders incubator, on a founder scholarship.</p>
+          </div>
+        </div>
+        {% include demo-cite.html %}
+      </div>
+    </article>
+
+    <article class="system" id="sys-2" data-reveal>
+      <div class="rail">
+        <p class="num">[2]</p>
+        <dl>
+          <div><dt>Where</dt><dd>Mercedes-Benz R&amp;D</dd></div>
+          <div><dt>I was the</dt><dd>Founder of the framework</dd></div>
+          <div><dt>When</dt><dd class="mono">2021 – 2025</dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <h3 class="h3-wide">Data.Insight.Chat, or how I got agents to argue about cars</h3>
+        <p>Ask a question in plain language. A team of LLM agents writes the SQL, picks it apart, rewrites it and draws you the chart. I built it on AutoGen and React, for enterprise automotive data.</p>
+        {% include demo-loop.html %}
+      </div>
+    </article>
+
+    <article class="system" id="sys-3" data-reveal>
+      <div class="rail">
+        <p class="num">[3]</p>
+        <dl>
+          <div><dt>Where</dt><dd>Mercedes-Benz R&amp;D</dd></div>
+          <div><dt>I was the</dt><dd>Technical / development lead</dd></div>
+          <div><dt>With</dt><dd>~15 engineers, worldwide</dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <h3 class="h3-wide">A feature store that eats 20 billion rows a day</h3>
+        <p>Cars talk a lot. Kafka carries it, Databricks cooks it, and models get their features fresh or in batches. That’s about <span class="ticker-line"><span class="ticker" data-rate="231481">231,481</span> rows <span data-ticker-label>every second</span></span>.</p>
+        <div class="diagram pipe" data-pipe>
+          <div class="pipe-art" role="img" aria-label="Vehicle telemetry streams through Confluent Kafka into Databricks, which fills a feature store with real-time and batch features. The stack runs on Azure.">
+          <svg class="wide" viewBox="-2 0 930 262" aria-hidden="true">
+            <path class="route" data-route="live" d="M90 122H676Q688 122 688 110V92Q688 80 700 80H820"/><path class="route" data-route="batch" d="M90 122H676Q688 122 688 134V150Q688 162 700 162H820"/>
+            <rect class="frame" x="714" y="6" width="210" height="204" rx="6"/><text class="f-label" x="730" y="30">Feature store</text>
+            {% include edge.html d="M176 122H234" %}
+            {% include edge.html d="M414 122H472" %}
+            {% include edge.html d="M652 122H676Q688 122 688 110V92Q688 80 700 80H726" %}
+            {% include edge.html d="M652 122H676Q688 122 688 134V150Q688 162 700 162H726" %}
+            {% include node.html x=0 y=86 w=174 h=72 title="Vehicle telemetry" sub="20B rows / day" kind="io" %}
+            {% include node.html x=238 y=86 w=174 h=72 title="Confluent Kafka" sub="streaming" %}
+            {% include node.html x=476 y=86 w=174 h=72 title="Databricks" sub="processing" %}
+            {% include node.html x=730 y=46 w=174 h=66 title="Real-time" sub="features" kind="core" %}
+            {% include node.html x=730 y=128 w=174 h=66 title="Batch" sub="features" kind="core" %}
+            <path class="ground" d="M238 236H924M238 230V242M924 230V242"/><rect class="ground-gap" x="548" y="224" width="66" height="24"/><text class="f-label" x="581" y="241" text-anchor="middle">Azure</text>
+          </svg>
+          <svg class="tall" viewBox="-2 0 328 438" aria-hidden="true">
+            <path class="route" data-route="live" d="M160 34V278Q160 288 150 288H90Q80 288 80 298V376"/><path class="route" data-route="batch" d="M160 34V278Q160 288 170 288H230Q240 288 240 298V376"/>
+            <rect class="frame" x="0" y="302" width="320" height="130" rx="6"/><text class="f-label" x="160" y="326" text-anchor="middle">Feature store</text>
+            {% include edge.html d="M160 66V98" %}
+            {% include edge.html d="M160 166V198" %}
+            {% include edge.html d="M160 266V278Q160 288 150 288H90Q80 288 80 298V338" %}
+            {% include edge.html d="M160 266V278Q160 288 170 288H230Q240 288 240 298V338" %}
+            {% include node.html x=60 y=2 w=200 h=64 title="Vehicle telemetry" sub="20B rows / day" kind="io" %}
+            {% include node.html x=60 y=102 w=200 h=64 title="Confluent Kafka" sub="streaming" %}
+            {% include node.html x=60 y=202 w=200 h=64 title="Databricks" sub="on azure" %}
+            {% include node.html x=14 y=342 w=138 h=68 title="Real-time" sub="features" kind="core" %}
+            {% include node.html x=168 y=342 w=138 h=68 title="Batch" sub="features" kind="core" %}
+          </svg>
+          <canvas hidden></canvas>
+          </div>
+          <fieldset class="pipe-dial" hidden>
+            <legend>One dot is</legend>
+            <label><input type="radio" name="dot" value="100000"><span>100,000 rows</span></label>
+            <label><input type="radio" name="dot" value="10000" checked><span>10,000</span></label>
+            <label><input type="radio" name="dot" value="1000"><span>1,000</span></label>
+            <p data-pipe-say aria-live="polite">Real-time dots go straight through. Batch dots wait for the bus.</p>
+          </fieldset>
+        </div>
+        <ul class="outcomes">
+          <li><span class="figure-num">200+</span>data-driven product decisions in 6 months, off our end-to-end governance and analytics pipeline</li>
+          <li><span class="figure-num">+10%</span>digital extras sales, from a two-tower recommender</li>
+          <li><span class="figure-num">+40%</span>forecast accuracy, from my earlier gradient boosting model for lease residual values</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="system" id="sys-4" data-reveal>
+      <div class="rail">
+        <p class="num">[4]</p>
+        <dl>
+          <div><dt>I’m the</dt><dd>Founder, CREATORS Community</dd></div>
+          <div><dt>Since</dt><dd class="mono">Jul 2025</dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <div class="lead-split lead-even">
+          <div>
+            <h3>CREATORS: 3,000+ people who’d rather be building</h3>
+            <p>It took six months to get to 3,000. We run hackathons and technical events with Cursor, RunPod and ElevenLabs, and I give enterprise AI workshops and talks. I’m also the Cursor Ambassador for Baden-Württemberg.</p>
+          </div>
+          <div>
+            <h4>I train models too</h4>
+            <p>My own R&amp;D covers training an LLM end to end and fine-tuning with LoRA. Nothing teaches you respect for a loss curve faster.</p>
+          </div>
+        </div>
+        <figure class="crowd" data-crowd>
+          <svg class="wide" viewBox="0 0 1000 300" role="img" aria-label="A field of 3,000 dots, one for each builder in the community."><rect width="1000" height="300" fill="url(#dot)"/></svg>
+          <svg class="tall" viewBox="0 0 500 600" role="img" aria-label="A field of 3,000 dots, one for each builder in the community."><rect width="500" height="600" fill="url(#dot)"/></svg>
+          <canvas hidden role="img" aria-label="A field of 3,000 dots, one for each builder in the community."></canvas>
+          <figcaption><span>3,000 dots, one per builder. <span class="crowd-tip" hidden>Run through the crowd, or click to start something.</span></span>
+            <span class="crowd-modes" role="group" aria-label="Arrange the crowd" hidden><button type="button" data-mode="grid" aria-pressed="true">Line up</button><button type="button" data-mode="teams" aria-pressed="false">Form teams</button><button type="button" data-mode="word" aria-pressed="false">Say your name</button></span></figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="record" id="record" data-section aria-labelledby="record-h">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2 id="record-h">Track record, with receipts</h2>
+      <p>I said I’d show my work.</p>
+    </header>
+    <article class="paper" data-reveal aria-labelledby="r-paper">
+      <div>
+        <p class="entry-meta"><span class="badge">IEEE MDM 2024</span><span>Peer-reviewed conference paper</span><span>Brussels</span></p>
+        <h3 id="r-paper">HySAAD – A Hybrid Selection Approach for Anonymization by Design in the Automotive Domain</h3>
+      </div>
+      <div>
+        <p class="paper-topic">Data privacy, by design</p>
+        <p>Cars collect a lot of data, and there are many ways to make it anonymous. HySAAD recommends the right one for each use case, so privacy is part of the design and not an apology afterwards. I co-authored it.</p>
+        <a class="btn" href="https://doi.org/10.1109/MDM61037.2024.00044">Find it on IEEE Xplore{% include icon.html name="out" %}</a>
+      </div>
+    </article>
+    <section class="patents" data-reveal aria-labelledby="r-pat">
+      <h3 id="r-pat">Five patents <span>1 granted, 4 filed</span></h3>
+      <ul>
+        <li>
+          <p class="entry-meta"><span class="badge">DE102025147467A1</span><span>Filed Nov 17, 2025</span></p>
+          <p class="entry-title"><a href="https://patents.google.com/patent/DE102025147467A1/en">Automated legal compliance monitoring aid for the use of vehicle <span class="nowrap">data{% include icon.html name="out" %}</span></a></p>
+          <p class="entry-note">An LLM checks each new use of car data against a legal knowledge graph and vector database, guided by a chain-of-thought dataset of expert decisions. Then it suggests how to anonymize the data.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">DE102025114612.8A</span><span>Filed Apr 14, 2025</span></p>
+          <p class="entry-title"><a href="https://patents.google.com/patent/DE102025114612A1/en">Computer-implemented method and computer program product for assessing license terms of software <span class="nowrap">modules{% include icon.html name="out" %}</span></a></p>
+          <p class="entry-note">An LLM reads the software licence so you don’t have to, scores how closely it matches set criteria and says how reliable that score is.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">DE102024002678A1</span><span>Filed Aug 17, 2024</span></p>
+          <p class="entry-title"><a href="https://patents.google.com/patent/DE102024002678A1/en">Recommendation engine and methods based on collaborative <span class="nowrap">filtering{% include icon.html name="out" %}</span></a></p>
+          <p class="entry-note">Recommendations that don’t need to know who you are. <span class="nowrap">K-anonymized</span> IDs let each device blend into a crowd.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">DE102023004039A1</span><span>Filed Oct 7, 2023</span></p>
+          <p class="entry-title"><a href="https://patents.google.com/patent/DE102023004039A1/en">Method for detecting the workload of a driver of a motor <span class="nowrap">vehicle{% include icon.html name="out" %}</span></a></p>
+          <p class="entry-note">A neural network estimates how busy your eyes and brain are, in real time, from sensors already in the car.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">IN 201641037373</span><span class="granted">Granted Jan 11, 2024</span></p>
+          <p class="entry-title">System and Method for Optimal Positioning of Base Station Antenna</p>
+          <p class="entry-note">A neural network reads the terrain and works out where the antenna should go.</p>
+        </li>
+      </ul>
+    </section>
+    <section class="schools" data-reveal aria-labelledby="r-edu">
+      <h3 id="r-edu">Schools and microphones</h3>
+      <ul>
+        <li>
+          <p class="entry-meta"><span class="badge">M.Tech</span><span>9.0/10</span></p>
+          <p class="entry-title">Electrical Engineering, IIT Madras</p>
+          <p class="entry-note">My RBCDSAI thesis, under Dr. Balaraman Ravindran, used deep learning for chemical reaction prediction and drug design.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">B.Tech</span><span>8.87/10</span></p>
+          <p class="entry-title">Electrical Engineering, IIT Madras</p>
+          <p class="entry-note">Minor in Operations Research, also known as maths for people who hate queues.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">Speaker</span><span>2023</span></p>
+          <p class="entry-title">Drive AI Summit</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">Guest</span></p>
+          <p class="entry-title">BIorDie Podcast</p>
+        </li>
+      </ul>
+    </section>
+  </div>
+</section>
+
+<section class="writing" id="writing" data-section aria-labelledby="writing-h">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2 id="writing-h">Things I wrote down</h2>
+      <p>Strong opinions, vintage 2021. <a href="{{ '/writing/' | relative_url }}">Open the archive</a></p>
+    </header>
+    <div data-reveal>
+      {%- assign picks = site.posts | where_exp: "p", "p.homepage != false" %}
+      {% include post-list.html posts=picks %}
+    </div>
+  </div>
+</section>

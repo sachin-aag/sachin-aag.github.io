@@ -1,0 +1,11 @@
+{%- comment -%} Stepper controls. Params: steps (labels separated by |) label {%- endcomment -%}
+{%- assign labels = include.steps | split: "|" -%}
+<div class="demo-bar">
+  <ol class="demo-steps" aria-label="{{ include.label }}">
+    {%- for step in labels %}
+    <li><button type="button" data-go="{{ forloop.index0 }}">{{ step }}</button></li>
+    {%- endfor %}
+  </ol>
+  <button class="demo-play" type="button" data-play hidden aria-label="Pause">{% include icon.html name="pause" %}</button>
+  <button class="demo-next" type="button" data-next><span data-next-label>Next</span>{% include icon.html name="enter" %}</button>
+</div>
