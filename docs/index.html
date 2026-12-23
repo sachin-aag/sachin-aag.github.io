@@ -167,51 +167,70 @@ layout: default
       <h2 id="record-h">Track record, with receipts</h2>
       <p>I said I’d show my work.</p>
     </header>
-    <div class="index">
-      <section class="index-col" data-reveal aria-labelledby="r-pat">
-        <h3 id="r-pat">Things with numbers on them</h3>
-        <ul>
-          <li>
-            <p class="entry-meta"><span class="badge">IN 201641037373</span><span class="granted">Granted</span><span>Issued May 4, 2018</span></p>
-            <p class="entry-title">System and Method for Optimal Positioning of Base Station Antenna</p>
-            <p class="entry-note">I used neural networks to work out where the antenna should go. Indian patent.</p>
-          </li>
-          <li>
-            <p class="entry-meta"><span class="badge">DE102023004039A1</span><span>Filed</span></p>
-            <p class="entry-title">Real-time driver distraction and cognitive-load prediction</p>
-            <p class="entry-note">In-car sensors that can tell when you’ve stopped watching the road. German patent filing.</p>
-          </li>
-          <li>
-            <p class="entry-meta"><span class="badge">IEEE MDM 2024</span><span>Brussels</span></p>
-            <p class="entry-title">HySAAD – A Hybrid Selection Approach for Anonymization by Design in the Automotive Domain</p>
-            <p class="entry-note">My IEEE paper on making car data anonymous from the start, not as an afterthought.</p>
-          </li>
-        </ul>
-      </section>
-      <section class="index-col" data-reveal aria-labelledby="r-edu">
-        <h3 id="r-edu">Schools and microphones</h3>
-        <ul>
-          <li>
-            <p class="entry-meta"><span class="badge">M.Tech</span><span>9.0/10</span></p>
-            <p class="entry-title">Electrical Engineering, IIT Madras</p>
-            <p class="entry-note">My RBCDSAI thesis, under Dr. Balaraman Ravindran, used deep learning for chemical reaction prediction and drug design.</p>
-          </li>
-          <li>
-            <p class="entry-meta"><span class="badge">B.Tech</span><span>8.87/10</span></p>
-            <p class="entry-title">Electrical Engineering, IIT Madras</p>
-            <p class="entry-note">Minor in Operations Research, also known as maths for people who hate queues.</p>
-          </li>
-          <li>
-            <p class="entry-meta"><span class="badge">Speaker</span><span>2023</span></p>
-            <p class="entry-title">Drive AI Summit</p>
-          </li>
-          <li>
-            <p class="entry-meta"><span class="badge">Guest</span></p>
-            <p class="entry-title">BIorDie Podcast</p>
-          </li>
-        </ul>
-      </section>
-    </div>
+    <article class="paper" data-reveal aria-labelledby="r-paper">
+      <div>
+        <p class="entry-meta"><span class="badge">IEEE MDM 2024</span><span>Peer-reviewed conference paper</span><span>Brussels</span></p>
+        <h3 id="r-paper">HySAAD – A Hybrid Selection Approach for Anonymization by Design in the Automotive Domain</h3>
+      </div>
+      <div>
+        <p class="paper-topic">Data privacy, by design</p>
+        <p>Cars collect a lot of data, and there are many ways to make it anonymous. HySAAD recommends the right one for each use case, so privacy is part of the design and not an apology afterwards. I co-authored it.</p>
+        <a class="btn" href="https://doi.org/10.1109/MDM61037.2024.00044">Find it on IEEE Xplore{% include icon.html name="out" %}</a>
+      </div>
+    </article>
+    <section class="patents" data-reveal aria-labelledby="r-pat">
+      <h3 id="r-pat">Five patents <span>1 granted, 4 filed</span></h3>
+      <ul>
+        <li>
+          <p class="entry-meta"><span class="badge">DE102025147467A1</span><span>Filed Nov 17, 2025</span></p>
+          <p class="entry-title"><a href="https://patents.google.com/patent/DE102025147467A1/en">Automated legal compliance monitoring aid for the use of vehicle <span class="nowrap">data{% include icon.html name="out" %}</span></a></p>
+          <p class="entry-note">An LLM checks each new use of car data against a legal knowledge graph and vector database, guided by a chain-of-thought dataset of expert decisions. Then it suggests how to anonymize the data.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">DE102025114612.8A</span><span>Filed Apr 14, 2025</span></p>
+          <p class="entry-title"><a href="https://patents.google.com/patent/DE102025114612A1/en">Computer-implemented method and computer program product for assessing license terms of software <span class="nowrap">modules{% include icon.html name="out" %}</span></a></p>
+          <p class="entry-note">An LLM reads the software licence so you don’t have to, scores how closely it matches set criteria and says how reliable that score is.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">DE102024002678A1</span><span>Filed Aug 17, 2024</span></p>
+          <p class="entry-title"><a href="https://patents.google.com/patent/DE102024002678A1/en">Recommendation engine and methods based on collaborative <span class="nowrap">filtering{% include icon.html name="out" %}</span></a></p>
+          <p class="entry-note">Recommendations that don’t need to know who you are. <span class="nowrap">K-anonymized</span> IDs let each device blend into a crowd.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">DE102023004039A1</span><span>Filed Oct 7, 2023</span></p>
+          <p class="entry-title"><a href="https://patents.google.com/patent/DE102023004039A1/en">Method for detecting the workload of a driver of a motor <span class="nowrap">vehicle{% include icon.html name="out" %}</span></a></p>
+          <p class="entry-note">A neural network estimates how busy your eyes and brain are, in real time, from sensors already in the car.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">IN 201641037373</span><span class="granted">Granted</span><span>Issued May 4, 2018</span></p>
+          <p class="entry-title">System and Method for Optimal Positioning of Base Station Antenna</p>
+          <p class="entry-note">A neural network reads the terrain and works out where the antenna should go.</p>
+        </li>
+      </ul>
+    </section>
+    <section class="schools" data-reveal aria-labelledby="r-edu">
+      <h3 id="r-edu">Schools and microphones</h3>
+      <ul>
+        <li>
+          <p class="entry-meta"><span class="badge">M.Tech</span><span>9.0/10</span></p>
+          <p class="entry-title">Electrical Engineering, IIT Madras</p>
+          <p class="entry-note">My RBCDSAI thesis, under Dr. Balaraman Ravindran, used deep learning for chemical reaction prediction and drug design.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">B.Tech</span><span>8.87/10</span></p>
+          <p class="entry-title">Electrical Engineering, IIT Madras</p>
+          <p class="entry-note">Minor in Operations Research, also known as maths for people who hate queues.</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">Speaker</span><span>2023</span></p>
+          <p class="entry-title">Drive AI Summit</p>
+        </li>
+        <li>
+          <p class="entry-meta"><span class="badge">Guest</span></p>
+          <p class="entry-title">BIorDie Podcast</p>
+        </li>
+      </ul>
+    </section>
   </div>
 </section>
 
