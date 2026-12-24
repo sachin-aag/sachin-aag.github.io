@@ -279,7 +279,7 @@ a.back:hover .icon { transform: translateX(-4px); }
 .site-footer { padding-block: clamp(64px, 8vw, 104px) 32px; background: #111214; color: #F3F4F6; }
 [data-theme="dark"] .site-footer { background: var(--sheet); border-top: 1px solid var(--rule); }
 .site-footer :focus-visible { outline-color: #8FA5FF; }
-.footer-line { max-width: 14em; font: 400 clamp(2.4rem, 5.200vw, 4.1rem)/1.02 var(--serif); letter-spacing: -.025em; text-wrap: balance; }
+.footer-line { max-width: 18em; font: 400 clamp(2.4rem, 5.200vw, 4.1rem)/1.02 var(--serif); letter-spacing: -.025em; text-wrap: balance; }
 .footer-line em { color: #8FA5FF; }
 .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px 40px; margin-top: clamp(36px, 5vw, 64px); padding-top: 24px; border-top: 1px solid #33363E; }
 .footer-mail { font: 500 clamp(1rem, 2vw, 1.25rem)/1.5 var(--mono); text-underline-offset: 6px; text-decoration-thickness: 1px; }
