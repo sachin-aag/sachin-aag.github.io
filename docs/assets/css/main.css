@@ -196,6 +196,10 @@ a.btn:hover .icon { transform: translate(2px, -2px); }
 .schools { margin-top: 28px; }
 .schools ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(40px, 6vw, 96px); }
 .schools li { padding: 22px 0 24px; border-top: 1px solid var(--rule); }
+.schools-degree { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px clamp(40px, 6vw, 96px); align-items: start; }
+.schools-degree .entry-meta, .schools-degree .entry-title { grid-column: 1; }
+.schools-degree .entry-notes { grid-column: 2; grid-row: 1 / span 3; display: flex; flex-direction: column; gap: 10px; margin-top: 0; }
+.schools-degree .entry-note { margin-top: 0; }
 .entry-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font: 500 .82rem/1.5 var(--mono); color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .badge { padding: 3px 9px; color: var(--accent); background: var(--accent-soft); border-radius: 4px; }
 .granted { color: var(--ink); }
@@ -208,8 +212,8 @@ a.btn:hover .icon { transform: translate(2px, -2px); }
 
 /* Writing */
 .writing { padding-block: clamp(80px, 10vw, 136px); }
-.post-row { display: grid; grid-template-columns: 104px minmax(0, 1fr) auto; align-items: baseline; gap: 8px 24px; padding: 24px 0; border-bottom: 1px solid var(--rule-strong); text-decoration: none; }
-.post-row time { font: 500 .84rem/1.4 var(--mono); color: var(--ink-3); }
+.post-row { display: grid; grid-template-columns: 8.6rem minmax(0, 1fr) auto; align-items: baseline; gap: 8px 24px; padding: 24px 0; border-bottom: 1px solid var(--rule-strong); text-decoration: none; }
+.post-row time { font: 500 .84rem/1.4 var(--mono); color: var(--ink-3); white-space: nowrap; }
 .post-row-text { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: baseline; gap: 4px 32px; transition: transform .4s var(--ease); }
 .post-row-title { font: 400 1.75rem/1.12 var(--serif); letter-spacing: -.015em; transition: color .2s; }
 .post-row-desc { font-size: .94rem; line-height: 1.55; color: var(--ink-2); }
@@ -217,6 +221,14 @@ a.btn:hover .icon { transform: translate(2px, -2px); }
 .post-row:hover .post-row-text { transform: translateX(10px); }
 .post-row:hover .post-row-title, .post-row:hover .icon { color: var(--accent); }
 .post-row:hover .icon { transform: translateX(6px); }
+.post-row[target="_blank"]:hover .icon { transform: translate(3px, -3px); }
+.writing-more { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; margin-top: 28px; }
+.writing-more a { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; color: var(--accent); text-decoration: none; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.writing-more a:hover { text-decoration: underline; }
+.writing-more .icon { color: var(--ink-3); transition: transform .4s var(--ease), color .2s; }
+.writing-more a:hover .icon { color: inherit; }
+.writing-more a[target="_blank"]:hover .icon { transform: translate(2px, -2px); }
+.writing-more a:not([target]):hover .icon { transform: translateX(4px); }
 
 /* Inner pages */
 .page { padding-block: clamp(56px, 8vw, 104px) clamp(72px, 9vw, 120px); }
@@ -226,6 +238,7 @@ a.btn:hover .icon { transform: translate(2px, -2px); }
 .page-section { margin-top: clamp(40px, 5vw, 64px); }
 .page-section h2 { font-size: 2rem; line-height: 1.1; }
 .page-section h2 + p { margin-top: 8px; color: var(--ink-2); }
+.page-section h2 + p a { color: var(--accent); font-weight: 600; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .page-section .posts { margin-top: 24px; border-top: 1px solid var(--ink); }
 
 .post { max-width: 720px; padding-block: clamp(40px, 5vw, 64px) clamp(72px, 9vw, 112px); }
@@ -311,7 +324,9 @@ a.back:hover .icon { transform: translateX(-4px); }
   .site-header nav { gap: 14px; }
   .site-header nav a { font-size: .84rem; }
   .wordmark { font-size: 1.25rem; }
-  .section-head, .lead-split, .outcomes, .paper, .patents li, .schools ul { grid-template-columns: minmax(0, 1fr); }
+  .section-head, .lead-split, .outcomes, .paper, .patents li, .schools ul, .schools-degree { grid-template-columns: minmax(0, 1fr); }
+  .schools-degree .entry-meta, .schools-degree .entry-title, .schools-degree .entry-notes { grid-column: auto; grid-row: auto; }
+  .schools-degree .entry-notes { margin-top: 8px; }
   .rail { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .rail dl { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .rail dl > div { display: grid; grid-template-columns: 60px minmax(0, 1fr); align-items: baseline; }

@@ -1,0 +1,32 @@
+url: https://ailabnotes.substack.com/
+highlights:
+  - title: HERMES overtakes Openclaw
+    datetime: "2026-05-11"
+    when: May 11, 2026
+    url: https://ailabnotes.substack.com/p/hermes-overtakes-openclaw
+    description: Bigger context windows break AI cooperation while Hermes Agent claims the top spot.
+  - title: The execution layer rewrite
+    datetime: "2026-05-03"
+    when: May 3, 2026
+    url: https://ailabnotes.substack.com/p/the-execution-layer-rewrite
+    description: Open weights top the coding charts and why agent harnesses belong outside the sandbox.
+  - title: The war on the KV cache
+    datetime: "2026-04-26"
+    when: Apr 26, 2026
+    url: https://ailabnotes.substack.com/p/the-war-on-the-kv-cache
+    description: DeepSeek V4 drops a 1.6T parameter masterclass while vLLM gets elastic memory.
+  - title: The inference-time takeover
+    datetime: "2026-04-21"
+    when: Apr 21, 2026
+    url: https://ailabnotes.substack.com/p/the-inference-time-takeover
+    description: Moonshot scales agent swarms to 300, and smaller models learn to hit backspace.
+  - title: Building AI Wrappers
+    datetime: "2025-09-10"
+    when: Sep 10, 2025
+    url: https://ailabnotes.substack.com/p/building-ai-wrappers
+    description: One of the best ways to make money on the internet is to make niche AI models more accessible to the general public.
+  - title: '"You are the messiah" and other LLM Bugs'
+    datetime: "2025-07-19"
+    when: Jul 19, 2025
+    url: https://ailabnotes.substack.com/p/you-are-the-messiah-and-other-llm
+    description: LLMs are really useful, but using them comes with its own set of bugs — from dangerous to quirky.

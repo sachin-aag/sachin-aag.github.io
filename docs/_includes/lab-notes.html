@@ -1,0 +1,14 @@
+<ul class="posts">
+  {%- for note in site.data.lab_notes.highlights %}
+  <li>
+    <a class="post-row" href="{{ note.url }}" target="_blank" rel="noopener noreferrer">
+      <time datetime="{{ note.datetime }}">{{ note.when }}</time>
+      <span class="post-row-text">
+        <span class="post-row-title">{{ note.title }}</span>
+        <span class="post-row-desc">{{ note.description }}</span>
+      </span>
+      {% include icon.html name="out" %}
+    </a>
+  </li>
+  {%- endfor %}
+</ul>

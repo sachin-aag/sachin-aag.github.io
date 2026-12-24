@@ -1,23 +1,31 @@
 ---
 layout: default
 title: Writing
-description: "Things I wrote down, including the full 2021 archive."
+description: "Things I wrote down: current notes on AI Lab Notes, plus the 2021 archive."
 ---
 {%- assign current = site.posts | where_exp: "p", "p.archive != true" -%}
 {%- assign archive = site.posts | where_exp: "p", "p.archive == true" -%}
 <div class="wrap page">
   <header class="page-head">
     <h1>Things I wrote down</h1>
+    <p>Current notes live on <a href="{{ site.data.lab_notes.url }}" target="_blank" rel="noopener noreferrer">AI Lab Notes</a>. The 2021 archive stays below, opinions included.</p>
   </header>
-  {%- if current.size > 0 %}
   <section class="page-section" aria-labelledby="notes">
-    <h2 id="notes">Notes</h2>
+    <div>
+      <h2 id="notes">AI Lab Notes (Substack)</h2>
+      <p>Six I still stand by. <a href="{{ site.data.lab_notes.url }}" target="_blank" rel="noopener noreferrer">Read all on AI Lab Notes</a></p>
+    </div>
+    {% include lab-notes.html %}
+  </section>
+  {%- if current.size > 0 %}
+  <section class="page-section" aria-labelledby="local-notes">
+    <h2 id="local-notes">Notes</h2>
     {% include post-list.html posts=current %}
   </section>
   {%- endif %}
   <section class="page-section" aria-labelledby="archive">
     <div>
-      <h2 id="archive">2021 archive</h2>
+      <h2 id="archive">Older archive (2021)</h2>
       <p>Kept exactly as opinionated as I wrote them. The figures and predictions are from 2021 too.</p>
     </div>
     {% include post-list.html posts=archive %}
