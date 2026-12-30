@@ -188,6 +188,15 @@ a.btn:hover .icon { transform: translate(2px, -2px); }
 .paper h3 { margin-top: 18px; font-size: clamp(1.75rem, 2.7vw, 2.3rem); line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
 .paper-topic { font-weight: 700; }
 .paper-topic + p { margin: 8px 0 20px; color: var(--ink-2); }
+.paper-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn-cite { background: var(--sheet); }
+.btn-cite:hover { border-color: var(--accent); }
+.cite-count { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 6px; font: 600 .82rem/1 var(--mono); color: var(--on-accent); background: var(--accent); border-radius: 4px; margin-right: 4px; }
+.scholar-link { margin-top: 12px; }
+.scholar-link a { display: inline-flex; align-items: center; gap: 6px; font-size: .9rem; font-weight: 600; color: var(--ink-2); text-decoration: none; transition: color .2s; }
+.scholar-link a:hover { color: var(--accent); }
+.scholar-link .icon { width: 14px; height: 14px; color: var(--ink-3); transition: transform .3s var(--ease), color .2s; }
+.scholar-link a:hover .icon { color: inherit; transform: translate(2px, -2px); }
 .patents h3, .schools h3 { padding: 28px 0 18px; font: 700 1.02rem/1.4 var(--sans); }
 .patents h3 span { margin-left: 8px; font: 500 .82rem/1 var(--mono); color: var(--ink-3); }
 .patents li { display: grid; grid-template-columns: 190px minmax(0, 1.1fr) minmax(0, 1fr); gap: 6px clamp(24px, 3.4vw, 48px); padding: 24px 0 26px; border-top: 1px solid var(--rule); }

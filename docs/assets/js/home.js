@@ -22,7 +22,7 @@
   (function () {
     var hero = document.querySelector('.hero');
     var tidy = document.querySelector('[data-tidy]');
-    var rest = { 'stamp-ai': -7, 'stamp-crew': 9, 'stamp-pat': 4, 'stamp-tag': -5 };
+    var rest = { 'stamp-ai': -7, 'stamp-crew': 9, 'stamp-pat': 4 };
     var top = 1;
     var running = false;
 
