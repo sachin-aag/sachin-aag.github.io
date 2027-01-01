@@ -126,17 +126,7 @@
     if (Site.reduced.matches) finish(); else tick(began);
     return { next: finish, prev: function () {}, destroy: function () { cancelAnimationFrame(frame); } };
   }
-  function setupCity(root) {
-    function draw() {
-      root.querySelectorAll('[data-tz]').forEach(function (el) {
-        el.textContent = new Date().toLocaleTimeString('en-GB', { timeZone: el.dataset.tz, hour: '2-digit', minute: '2-digit' });
-      });
-    }
-    draw();
-    var timer = setInterval(draw, 5000);
-    return { next: function () {}, prev: function () {}, destroy: function () { clearInterval(timer); } };
-  }
-  var sceneSetup = { loop: setupDemo, cite: setupDemo, tldr: setupTldr, city: setupCity };
+  var sceneSetup = { loop: setupDemo, cite: setupDemo, tldr: setupTldr };
 
   /* ---------- Palette ---------- */
   var dialog = document.getElementById('palette');
